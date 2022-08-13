@@ -6,6 +6,8 @@
 
 ## For those who clone the repository to their local IDEs, run the following codes:
 
+> npm create vite@latest
+>
 > npx degit user/project my-project (wherever your project directory is)
 >
 > cd my-project (your project name)
